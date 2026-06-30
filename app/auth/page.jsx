@@ -37,7 +37,7 @@ export default function AuthPage() {
       <div className="relative z-10 flex justify-center pt-12">
         <Image
           src="/shape-ai-logo.svg"
-          alt="FIT.AI"
+          alt="SHAPE.AI"
           width={146}
           height={40}
           style={{ width: 146, height: 40 }}
